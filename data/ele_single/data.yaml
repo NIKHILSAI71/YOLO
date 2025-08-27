@@ -1,0 +1,5 @@
+path: D:\Downloads\creative\yolo-v1\data\ele_single
+train: images/train
+val: images/val
+names:
+- elephant
