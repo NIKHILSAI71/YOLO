@@ -1,0 +1,15 @@
+.env
+.yoloenv 
+
+out/
+runs/
+
+__pycache__/
+
+*dataset*/
+
+yolov8*.pt
+project-data/
+
+test_results/
+gallery/
